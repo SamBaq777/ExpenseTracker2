@@ -6,6 +6,11 @@ class Program
 {
     static void Main(string[] args)
     {
+        // Detta är en ändring för att skapa en pull request
+
+        // Test commit for feature branch
+        // Test commit for PR
+
         // 1. Ladda JSON från fil
         var expenses = JsonStorage.Load();
 
