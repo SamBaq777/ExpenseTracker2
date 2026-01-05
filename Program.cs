@@ -6,6 +6,9 @@ class Program
 {
     static void Main(string[] args)
     {
+        // Test commit for feature branch
+        // Test commit for PR
+
         // 1. Ladda JSON från fil
         var expenses = JsonStorage.Load();
 
